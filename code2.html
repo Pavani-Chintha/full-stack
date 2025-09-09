@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EM Biodata</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        img {
+            max-width: 200px;
+            height: auto;
+        }
+        table {
+            border-collapse: collapse;
+            width: 50%;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        form {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>EM Biodata</h1>
+    <img src="images/em-photo.png" alt="EM Photo">
+
+    <section>
+        <h2>Personal Information</h2>
+        <ul>
+            <li><strong>Name:</strong> EM</li>
+            <li><strong>Age:</strong> 25</li>
+            <li><strong>Location:</strong> Lagos, Nigeria</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <ul>
+            <li>B.Sc. in Computer Science</li>
+            <li>M.Sc. in Software Engineering</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>About Me</h2>
+        <p>I am a passionate software developer with hands-on experience in building web and mobile applications. I enjoy solving problems and learning new technologies.</p>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <table>
+            <tr>
+                <th>Skill</th>
+                <th>Proficiency</th>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>Python</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>HTML/CSS</td>
+                <td>Intermediate</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Contact Me</h2>
+        <form>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+</body>
+</html>
