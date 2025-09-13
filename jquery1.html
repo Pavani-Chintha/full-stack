@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<input id="name" type="text" placeholder="Enter name">
+<button id="btn">Click Me</button>
+
+<p id="result"></p>
+
+<script> 
+  $(document).ready(function(){
+    $("#add").click(function()){
+        let task=$("#my Input").val();
+        if(task){
+            $("#list").append("<li>"+task+"<li>");
+            $("#myInput").val();
+        }
+    
+    });
+</script>
+
+</body>
+</html>

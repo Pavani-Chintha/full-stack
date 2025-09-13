@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fare Information</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      padding: 40px;
+      text-align: center;
+    }
+    .fare-box {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      display: inline-block;
+    }
+    .fare-box h1 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+    .fare-box p {
+      font-size: 18px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="fare-box">
+    <h1>Fare Details</h1>
+    <p>For the next <strong>10 km</strong>, the price is <strong>₹15</strong>.</p>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fare Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef;
+      padding: 40px;
+      text-align: center;
+    }
+    .calculator {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      display: inline-block;
+    }
+    input[type="number"] {
+      padding: 10px;
+      font-size: 16px;
+      width: 100px;
+      margin-bottom: 20px;
+    }
+    .result {
+      font-size: 20px;
+      color: #333;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="calculator">
+    <h2>Fare Calculator</h2>
+    <p>Enter distance (km):</p>
+    <input type="number" id="kmInput" placeholder="e.g. 12">
+    <div class="result" id="fareResult"></div>
+  </div>
+
+  <script>
+    const kmInput = document.getElementById('kmInput');
+    const fareResult = document.getElementById('fareResult');
+
+    kmInput.addEventListener('input', () => {
+      const km = parseFloat(kmInput.value);
+      if (isNaN(km)) {
+        fareResult.textContent = '';
+        return;
+      }
+      const fare = km <= 10 ? 15 : 20;
+      fareResult.textContent = `For ${km} km, the price is ₹${fare}.`;
+    });
+  </script>
+</body>
+</html>
+
